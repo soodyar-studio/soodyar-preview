@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>راهنمای افزونه سودیار</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: #f5f6fa;
+      color: #25283a;
+      line-height: 2;
+    }
+    header {
+      background: linear-gradient(135deg, #242b55, #5865a8);
+      color: white;
+      padding: 55px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: 34px; }
+    header p { margin: 0; color: #e2e5ff; }
+    .container { max-width: 900px; margin: 30px auto; padding: 0 18px; }
+    .intro, .section {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 22px #20284a0b;
+    }
+    h2 {
+      color: #39477f;
+      font-size: 21px;
+      margin-top: 0;
+      border-bottom: 1px solid #edf0f7;
+      padding-bottom: 12px;
+    }
+    h3 { font-size: 17px; color: #39477f; }
+    .step {
+      background: #f6f7fc;
+      border-right: 4px solid #7885c5;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 12px 0;
+    }
+    .note {
+      background: #fff7e8;
+      border-right: 4px solid #e6ad48;
+      padding: 14px 17px;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+    ul { padding-right: 22px; }
+    li { margin: 7px 0; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #777d91;
+      font-size: 13px;
+    }
+    .brand { color: #aebaff; font-weight: 700; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>راهنمای استفاده از سودیار</h1>
+  <p>افزونه گزارش فروش و محاسبه سود ووکامرس</p>
+  <div class="brand">SOODYAR</div>
+</header>
+
+<main class="container">
+
+  <section class="intro">
+    <h2>به راهنمای سودیار خوش آمدید</h2>
+    <p>
+      سودیار افزونه‌ای برای مدیریت گزارش‌های فروش و بررسی سود ناخالص
+      فروشگاه ووکامرسی است. با استفاده از این افزونه می‌توانید
+      اطلاعات فروش، سفارش‌ها و وضعیت محاسبه سود را در یک داشبورد فارسی مشاهده کنید.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>۱. شروع کار با افزونه</h2>
+    <div class="step">
+      افزونه سودیار را از بخش افزونه‌های وردپرس نصب و فعال کنید.
+    </div>
+    <div class="step">
+      پس از فعال‌سازی، وارد بخش داشبورد سودیار در پنل مدیریت وردپرس شوید.
+    </div>
+    <div class="step">
+      برای محاسبه سود، ابتدا قیمت خرید محصولات را ثبت کنید.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>۲. ثبت قیمت خرید محصولات</h2>
+    <p>
+      برای محاسبه سود ناخالص، لازم است قیمت خرید هر محصول مشخص باشد.
+    </p>
+    <ul>
+      <li>وارد بخش ویرایش محصول در ووکامرس شوید.</li>
+      <li>فیلد مربوط به قیمت خرید سودیار را پیدا کنید.</li>
+      <li>قیمت خرید محصول را وارد و تغییرات را ذخیره کنید.</li>
+    </ul>
+    <div class="note">
+      اگر قیمت خرید محصول ثبت نشده باشد، محاسبه سود آن ممکن است ناقص نمایش داده شود.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>۳. مشاهده گزارش‌های فروش و سود</h2>
+    <p>در داشبورد سودیار می‌توانید گزارش‌های زیر را بررسی کنید:</p>
+    <ul>
+      <li>میزان فروش امروز</li>
+      <li>گزارش فروش ماهانه</li>
+      <li>سود ناخالص سفارش‌ها</li>
+      <li>گزارش سفارش‌ها</li>
+      <li>محصولات پرفروش و پرسود</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>۴. انتخاب بازه زمانی</h2>
+    <p>
+      برای بررسی عملکرد فروشگاه در یک دوره مشخص، از فیلتر بازه زمانی
+      استفاده کنید. تاریخ شروع و پایان موردنظر را انتخاب کرده و گزارش را مشاهده کنید.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>۵. مشاهده سود هر سفارش</h2>
+    <p>
+      سودیار امکان بررسی سود ناخالص سفارش‌ها را فراهم می‌کند.
+      با ثبت صحیح قیمت خرید محصولات، اطلاعات سود سفارش‌ها دقیق‌تر نمایش داده می‌شود.
+    </p>
+    <div class="note">
+      در سفارش‌های قدیمی که اطلاعات خرید محصول در دسترس نیست،
+      می‌توانید هزینه خرید را به‌صورت دستی ثبت کنید؛ در صورت وجود این گزینه در نسخه نصب‌شده.
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>۶. خروجی گرفتن از گزارش‌ها</h2>
+    <p>
+      برای نگهداری یا بررسی اطلاعات در نرم‌افزارهای صفحه‌گسترده،
+      از قابلیت خروجی CSV استفاده کنید. گزارش موردنظر را انتخاب کرده
+      و گزینه دریافت خروجی را بزنید.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>۷. مفهوم محاسبه ناقص سود</h2>
+    <p>
+      اگر قیمت خرید یک یا چند محصول ثبت نشده باشد، سود مربوط به آن‌ها
+      قابل محاسبه دقیق نیست و ممکن است وضعیت محاسبه ناقص نمایش داده شود.
+    </p>
+    <p>
+      برای رفع این وضعیت، اطلاعات قیمت خرید محصولات را تکمیل کنید.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>نکات مهم</h2>
+    <ul>
+      <li>قیمت خرید محصولات را به‌درستی ثبت کنید.</li>
+      <li>گزارش‌ها را پس از ثبت اطلاعات بررسی کنید.</li>
+      <li>از اطلاعات فروشگاه خود نسخه پشتیبان تهیه کنید.</li>
+    </ul>
+    <div class="note">
+      سود نمایش‌داده‌شده در سودیار، سود ناخالص است و لزوماً هزینه‌هایی
+      مانند ارسال، بسته‌بندی و کارمزد را شامل نمی‌شود.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  راهنمای افزونه سودیار | SoodYar
+</footer>
+
+</body>
+</html>
